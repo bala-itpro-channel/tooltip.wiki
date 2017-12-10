@@ -12,4 +12,8 @@ The project is to demonstrate how to develop reusable component and implement in
 
 The following are the screen outputs 
 
+![](https://github.com/bala-itpro-channel/tooltip/blob/master/src/assets/screenshots/Homepage.PNG?raw=true)
+
 ![](https://github.com/bala-itpro-channel/tooltip/blob/master/src/assets/screenshots/tooltip1.PNG?raw=true)
+
+![](https://github.com/bala-itpro-channel/tooltip/blob/master/src/assets/screenshots/tooltip2.PNG?raw=true)
