@@ -1,4 +1,4 @@
-Welcome to the tooltip wiki!
+**Welcome to the tooltip wiki!**
 
 The project is to demonstrate how to develop reusable component and implement in angular project. The following are the features
 
@@ -10,7 +10,7 @@ The project is to demonstrate how to develop reusable component and implement in
 * Easy to run and deploy the application
 * Web Accessibility guidelines followed for font (used rem unit in css for font size which will help readability)
 
-The following are the screen outputs 
+**Tooltip demo screenshots **
 
 ![](https://github.com/bala-itpro-channel/tooltip/blob/master/src/assets/screenshots/Homepage.PNG?raw=true)
 
