@@ -10,7 +10,7 @@ The project is to demonstrate how to develop reusable component and implement in
 * Easy to run and deploy the application
 * Web Accessibility guidelines followed for font (used rem unit in css for font size which will help readability)
 
-**Tooltip demo screenshots **
+**Tooltip demo screenshots**
 
 ![](https://github.com/bala-itpro-channel/tooltip/blob/master/src/assets/screenshots/Homepage.PNG?raw=true)
 
