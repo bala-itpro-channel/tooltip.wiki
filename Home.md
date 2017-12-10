@@ -8,3 +8,8 @@ The project is to demonstrate how to develop reusable component and implement in
 * Used Lasy loading for Tooltip demo page (tool tip menu link)
 * Used Shared Module for reusable components
 * Easy to run and deploy the application
+* Web Accessibility guidelines followed for font (used rem unit in css for font size which will help readability)
+
+The following are the screen outputs 
+
+![](https://github.com/bala-itpro-channel/tooltip/blob/master/src/assets/screenshots/tooltip1.PNG?raw=true)
